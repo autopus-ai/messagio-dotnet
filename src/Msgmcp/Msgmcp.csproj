@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Msgmcp</RootNamespace>
+    <AssemblyName>Msgmcp</AssemblyName>
+    <Version>0.1.0</Version>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <LangVersion>12</LangVersion>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591;CA1848;CA1716;CA1720;CA1054;CA1056;CA1002;CA1819;CA1032;CA1064;CA2227;CA1308;CA1305</NoWarn>
+    <!-- Built from the repository only. `dotnet pack` produces nothing while this is false, so an
+         accidental `dotnet nuget push` has no package to send (the guard the other SDKs carry as
+         private/publish=false/allowed_push_host). Set it to true only in a deliberate release. -->
+    <IsPackable>true</IsPackable>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <PackageProjectUrl>https://messag.io</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/autopus-ai/messagio-dotnet</RepositoryUrl>
+    <Authors>Messagio Inc.</Authors>
+    <Company>주식회사 메시지오 (Messagio Inc.)</Company>
+    <Copyright>Copyright 2026 주식회사 메시지오 (Messagio Inc.)</Copyright>
+    <PackageId>Messagio</PackageId>
+    <PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
+    <Description>Messagio server SDK for .NET: API-key messaging, wallet and pricing reads, CRM ingest and webhook signature verification.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+    <None Include="../../NOTICE" Pack="true" PackagePath="/" />
+  </ItemGroup>
+
+</Project>
