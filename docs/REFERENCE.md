@@ -268,6 +268,7 @@ Generated from the contract (`~` is `/v1/workspaces/{workspace_id}`, bound by th
 | `api.Messages.CancelKakaoAlimtalkMessageAsync` | POST ~/kakao/alimtalk/messages/{message_id}/cancel | public | message:send | may hold (202) |
 | `api.Messages.CancelKakaoAlimtalkMessageGroupAsync` | POST ~/kakao/alimtalk/message-groups/{group_id}/cancel | public | message:send | may hold (202) |
 | `api.Messages.CreateAudienceSnapshotAsync` | POST ~/audience-snapshots | public | message:send |  |
+| `api.Messages.CreateBatchAsync` | POST ~/message-batches | public | message:send | required, may hold (202) |
 | `api.Messages.CreateKakaoAlimtalkMessageAsync` | POST ~/kakao/alimtalk/messages | public | message:send | required, may hold (202) |
 | `api.Messages.CreateKakaoAlimtalkMessageGroupAsync` | POST ~/kakao/alimtalk/message-groups | public | message:send | required, may hold (202) |
 | `api.Messages.CreateKakaoBrandMessageAsync` | POST ~/kakao/brand-messages | public | message:send | required, may hold (202) |
@@ -282,6 +283,7 @@ Generated from the contract (`~` is `/v1/workspaces/{workspace_id}`, bound by th
 | `api.Messages.CreateWorkspaceMessageGroupAsync` | POST ~/message-groups | public | message:send | required, may hold (202) |
 | `api.Messages.DispatchNowKakaoSendGroupAsync` | POST ~/kakao/send-groups/{group_id}/dispatch-now | public | message:send | may hold (202) |
 | `api.Messages.ExportMessagesAsync` | GET /v1/messages/export | p5 | message:read |  |
+| `api.Messages.GetBatchAsync` | GET ~/message-batches/{batch_id} | public | message:read |  |
 | `api.Messages.GetKakaoAlimtalkMessageAsync` | GET ~/kakao/alimtalk/messages/{message_id} | public | message:read |  |
 | `api.Messages.GetKakaoAlimtalkMessageGroupAsync` | GET ~/kakao/alimtalk/message-groups/{group_id} | public | message:read |  |
 | `api.Messages.GetKakaoBrandMessageAsync` | GET ~/kakao/brand-messages/{message_id} | public | message:read |  |
